@@ -1,0 +1,7 @@
+openai
+playwright
+streamlit
+python-dotenv
+pillow
+beautifulsoup4
+nest_asyncio
